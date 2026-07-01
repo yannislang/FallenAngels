@@ -1,0 +1,143 @@
+{
+  "brand_name": "FallenAngels",
+  "theme": "dark",
+  "archetype": "Brutalist / Archetype 5 (Luxury & Edgy)",
+  "visual_direction": "Underground streetwear, highly editorial, chaotic yet functional. Inspired by Rick Owens and Vetements. Raw, unfiltered, high-contrast, brutalist architecture applied to web.",
+  "colors": {
+    "background": "#000000",
+    "surface": "#0A0A0A",
+    "surface_elevated": "#141414",
+    "primary": "#FFFFFF",
+    "primary_foreground": "#000000",
+    "accent_blood": "#8B0000",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#8A8A8A",
+    "border_subtle": "#222222",
+    "border_hard": "#FFFFFF"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Anton, sans-serif",
+      "body": "JetBrains Mono, monospace",
+      "labels": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-5xl lg:text-6xl font-normal tracking-tighter uppercase leading-none",
+      "h2": "text-4xl lg:text-5xl font-normal tracking-tight uppercase leading-none",
+      "h3": "text-2xl uppercase tracking-wider",
+      "body": "text-sm md:text-base leading-relaxed tracking-tight",
+      "spec_text": "text-xs uppercase tracking-[0.2em] text-[#8A8A8A]"
+    },
+    "rules": [
+      "NEVER use Inter, Roboto, or standard web sans-serifs.",
+      "Headings must be Anton, uppercase, tight tracking, zero margins.",
+      "Body text acts like a 'spec sheet': monospaced, mechanical, and technical.",
+      "Extreme contrast: Pair massive H1/H2 with tiny spec_text."
+    ]
+  },
+  "layout_and_spacing": {
+    "strategy": "The Anti-Grid. Reject safe, standard 3-column layouts. Use asymmetrical, overlapping elements.",
+    "spacing_scale": "Tailwind scale with generous gaps (p-6, p-12, p-24) mixed with intentional negative space.",
+    "patterns": [
+      "Offset images by 5-10 degrees or use negative margins to break the grid.",
+      "Bleed text out of its container or overlap it heavily with imagery.",
+      "No vertical centering: align hard-left or hard-right.",
+      "Add thick borders (border-2 or border-4 border-white) around key containers, mimicking 'stickers' or 'tags'."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "style": "Massive, blocky, zero border-radius (rounded-none).",
+      "primary": "bg-white text-black font-heading text-2xl uppercase px-8 py-4 border-2 border-white hover:bg-black hover:text-white transition-colors duration-0",
+      "secondary": "bg-transparent text-white font-body text-xs uppercase tracking-widest px-6 py-3 border border-[#333333] hover:border-white transition-colors"
+    },
+    "cards_and_surfaces": {
+      "style": "Flat solid surfaces only. NO glassmorphism. NO gradients. NO soft drop shadows.",
+      "borders": "1px or 2px solid white/gray borders to expose the skeleton of the layout.",
+      "shadows": "Hard offset shadows only (e.g., shadow-[8px_8px_0px_#FFFFFF]) or zero shadow."
+    },
+    "navigation": {
+      "style": "Open mega-lists or massive side-drawers. Do not hide desktop links behind a hamburger.",
+      "header": "Sticky top, solid #000000 background (z-50) with 1px border-b border-[#222]."
+    },
+    "shadcn_overrides": {
+      "general": "Strip ALL border-radius to `rounded-none`. Override default fonts to JetBrains Mono.",
+      "dialog_drawer": "Use pure black backgrounds, sharp white borders, no backdrop blur (use solid black/80 overlay instead).",
+      "inputs": "Square inputs, bg-transparent, border-b only or thick 2px white borders."
+    }
+  },
+  "motion_and_interactions": {
+    "philosophy": "Function over form. Snap-in instantly or violent/raw micro-interactions.",
+    "hover_states": "Invert colors instantly (bg-white text-black) without smooth transitions (`duration-0`), or add hard offset shadows.",
+    "scroll": "Use Lenis for heavy, momentum-based premium scrolling.",
+    "decorative": "Continuous fast Marquee text ('Editorial Ribbon' style with massive outline text) in the background or at footer."
+  },
+  "pages_and_features": {
+    "hero_landing": {
+      "structure": "Massive Anton typography 'FALLEN / ANGELS' overlapping a raw, flash-photography hero image.",
+      "vibe": "Cinematic, dark, intimidating."
+    },
+    "product_catalog": {
+      "structure": "Asymmetrical masonry or bento grid. Some items span 2 columns, some 1. Chaotic layout but clean filtering.",
+      "filters": "Exposed sticky sidebar with monospaced text checkboxes. No hidden dropdowns."
+    },
+    "product_detail": {
+      "structure": "Split screen: 70% raw image gallery, 30% technical spec sheet for product details.",
+      "add_to_cart": "Massive block button that spans the entire width of the detail column."
+    },
+    "cart_drawer": {
+      "structure": "Slides in from right. Brutal black/white list of items. Hard-edged checkout button."
+    },
+    "admin_panel": {
+      "structure": "High-contrast dashboard. Grid borders visible. 1px borders everywhere. Monospaced data tables for products/orders."
+    }
+  },
+  "media": {
+    "guidelines": "Images must feel unfiltered, low-light, or flash-photography. No studio polish.",
+    "image_urls": [
+      {
+        "category": "hero_main",
+        "url": "https://images.pexels.com/photos/10421813/pexels-photo-10421813.jpeg",
+        "description": "Stylish man in all-black attire with chain. Use as the dominant cinematic entry image."
+      },
+      {
+        "category": "lookbook_background",
+        "url": "https://images.unsplash.com/photo-1756276900419-868625adff43",
+        "description": "Dark room with pipes. Use for atmospheric section breaks or about background."
+      },
+      {
+        "category": "product_hoodie_1",
+        "url": "https://images.pexels.com/photos/3894527/pexels-photo-3894527.jpeg",
+        "description": "Model in dark hoodie against black backdrop."
+      },
+      {
+        "category": "product_hoodie_2",
+        "url": "https://images.unsplash.com/photo-1594587002961-1a75dfaf34b8",
+        "description": "Woman in black hoodie with sunglasses."
+      },
+      {
+        "category": "product_flatlay",
+        "url": "https://images.pexels.com/photos/6342786/pexels-photo-6342786.jpeg",
+        "description": "Black sweatshirt flat lay for product catalog."
+      },
+      {
+        "category": "texture_overlay",
+        "url": "https://images.unsplash.com/photo-1579492450119-80542d516179",
+        "description": "Gritty concrete texture. Blend this via CSS as a noise/texture overlay on dark backgrounds."
+      }
+    ]
+  },
+  "testing": {
+    "requirements": "All interactive elements (buttons, inputs, filters, cart toggles, checkout actions) MUST include a kebab-case 'data-testid' attribute (e.g., 'add-to-cart-button', 'size-selector-m')."
+  },
+  "instructions_to_main_agent": [
+    "Install required fonts from Google Fonts: 'Anton' and 'JetBrains Mono'.",
+    "Install 'lucide-react' for sharp, technical icons.",
+    "Install '@radix-ui/react-icons' or 'iconoir-react' if breaking the standard look.",
+    "Do NOT use standard rounded Shadcn UI. You MUST override the global css variables to `--radius: 0;`.",
+    "Implement a mock Stripe checkout flow routing to a success page.",
+    "Admin panel must be protected by a simple login mock, containing a pure HTML/Tailwind table for managing inventory.",
+    "Enforce extreme contrast. Text over images MUST have gradients or black overlays ensuring APCA compliance.",
+    "Do NOT invent colors outside the Void Black/White/Concrete/Blood Red palette."
+  ]
+}
